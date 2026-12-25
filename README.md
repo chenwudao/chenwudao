@@ -36,8 +36,6 @@ We measured how often six models produced captions matching a specified target a
 
 | 项目 · Project | 我的工作 · Contribution |
 | --- | --- |
-| [真实机器人部署 · Robotics](https://github.com/chenwudao/chenwudao/tree/main/projects/robotics) | 在 FR3、Kinova Gen3 和 UF6 上部署 VLA，参与人形与四足机器人实验。Platform notes and an observation-to-action log template. |
-| [复旋无人机 · Compound-rotor UAV](https://github.com/chenwudao/chenwudao/tree/main/projects/compound-rotor-uav) | 联合负责构型设计、视觉感知与周期控制。I co-lead the project and work on vision and control at a fixed power budget. |
 | [智能眼镜 · Auto-Glass](https://github.com/chenwudao/Auto-Glass-Model) | 为 MR 手势示教设计眯眼测距算法。The public prototype covers simulated eye features and regression. |
 | [OpenMV Searching Car](https://github.com/chenwudao/OpenMV-and-Searching-Car) | 视觉通道识别与小车控制。STM32 control code and notes on stabilizing an OpenMV region of interest. |
 
