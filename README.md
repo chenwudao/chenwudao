@@ -22,7 +22,7 @@ I worked on modeling, validation and visualization. The random forest averaged *
 
 ### [CROA: Cross-Representation Optimal Alignment for Fine-Grained Targeted Transfer Attacks on MLLMs](https://github.com/chenwudao/CROAttack)
 
-**共同第一作者 · Co-first author** · 公开稿件，录用结果待定 · [Manuscript](https://github.com/chenwudao/CROAttack/blob/main/paper_icassp/CROA_ICASSP2027.pdf) · [中文笔记](https://chenwudao.github.io/blog/croa-evaluation/) · [English notes](https://chenwudao.github.io/en/blog/croa-evaluation/)
+**第一作者 · First author** · 公开稿件，录用结果待定 · [Manuscript](https://github.com/chenwudao/CROAttack/blob/main/paper_icassp/CROA_ICASSP2027.pdf) · [中文笔记](https://chenwudao.github.io/blog/croa-evaluation/) · [English notes](https://chenwudao.github.io/en/blog/croa-evaluation/)
 
 我们用 100 对图像评测六个多模态模型，分析相同的图像变化如何影响不同模型生成的描述。  
 We measured how often six models produced captions matching a specified target and how many target details the captions retained.
