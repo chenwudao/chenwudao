@@ -27,10 +27,26 @@ I worked on modeling, validation and visualization. The random forest averaged *
 我们用 100 对图像评测六个多模态模型，分析相同的图像变化如何影响不同模型生成的描述。  
 We measured how often six models produced captions matching a specified target and how many target details the captions retained.
 
-<!-- Add a new entry above this line after public release. -->
-> **Private · 后续研究**  
-> 部分在准备或匿名评审中的项目暂不公开。待可以分享时，我会在这里补充论文与代码。  
-> I keep repositories for work in preparation or anonymous review private until I can share them.
+## 研究经历 · Research experience
+
+> 两篇论文均已投稿，暂无 arXiv 预印本。论文与代码暂不公开。  
+> Both manuscripts have been submitted. Neither has an arXiv preprint. The manuscripts and code remain private.
+
+### TacBound · 易损物体的视触觉抓取 / Visuotactile control for fragile objects
+
+**第一作者 · First author**
+
+抓起纸杯时，夹得太松会滑落，太紧又会压瘪杯壁。我将接触前的视觉估计与抓取过程中的指尖触觉结合，让机器人在保持原有动作策略不变的情况下调整握力，并在不同机械臂上验证了这套方法。
+
+A loose grip lets a paper cup slip, while a tight one can crush it. I combined visual estimates before contact with fingertip feedback during the grasp to adjust grip force while keeping the motion policy frozen. I evaluated the approach across several robot arms.
+
+### IS-Attack · 多模态模型的视觉编码器鲁棒性 / Vision encoder robustness in multimodal models
+
+**第一作者 · First author**
+
+视觉编码器受到干扰后，模型会漏掉图像细节，还是会凭空描述物体？我在三种开源模型上比较了六种视觉编码器配置，分别评估图像描述、视觉问答和物体幻觉。
+
+When visual features are perturbed, does a model miss details or describe objects that are absent? I compared six vision encoder configurations across three open models, evaluating captioning, visual question answering and object hallucination separately.
 
 ## 机器人与交互 · Robotics and interaction
 
