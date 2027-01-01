@@ -49,7 +49,7 @@ Can the same image perturbation steer different models toward the details of a c
 
 How can a robot pick up a raw egg without dropping or cracking it? Before contact, TacBound uses vision to estimate the grip force needed and set a deformation reference. During transport, it adjusts the grip using fingertip feedback while keeping the VLA policy frozen. We tested it on a Franka Research 3 and released the code and 50 real-robot clips, including successes and failures.
 
-[代码 · Code](https://github.com/chenwudao/Tacbound) · [真机演示 · Demo](https://github.com/chenwudao/Tacbound/blob/main/demos/README.md) · [生鸡蛋抓放 · Egg placement](https://github.com/chenwudao/Tacbound/blob/main/demos/videos/04_novel_object_egg/egg_03_tacbound_intact.mp4)
+[项目页](https://chenwudao.github.io/blog/tacbound/) · [Project Page](https://chenwudao.github.io/en/blog/tacbound/) · [代码 · Code](https://github.com/chenwudao/Tacbound) · [真机演示 · Demo](https://github.com/chenwudao/Tacbound/blob/main/demos/README.md) · [生鸡蛋抓放 · Egg placement](https://github.com/chenwudao/Tacbound/blob/main/demos/videos/04_novel_object_egg/egg_03_tacbound_intact.mp4)
 
 ### IS-Attack · 多模态大模型的视觉编码器鲁棒性 / Vision encoder robustness in multimodal large language models
 
@@ -61,11 +61,13 @@ When visual features are perturbed, does a model miss details or describe object
 
 论文与代码暂未公开。 / The manuscript and code are not public.
 
+[评测任务图解](https://chenwudao.github.io/blog/vision-encoder-evaluation/) · [Illustrated evaluation guide](https://chenwudao.github.io/en/blog/vision-encoder-evaluation/)
+
 ## 机器人与交互 · Robotics and interaction
 
 | 项目 · Project | 可以查看的内容 · What to explore |
 | --- | --- |
-| [RunAhead G1](https://github.com/chenwudao/RunAhead-G1) | 在 500 条仿真赛道上比较受扰后的奔跑恢复。Replay joint trajectories and compare V15 with V5 on the same courses. |
+| [RunAhead G1](https://github.com/chenwudao/RunAhead-G1) | [仿真回放](https://chenwudao.github.io/blog/runahead-g1/) · [Simulation demo](https://chenwudao.github.io/en/blog/runahead-g1/) · 对照 500 条赛道的恢复结果。Compare V15 and V5 on 500 paired MuJoCo courses. |
 | [Embodied Adapters](https://github.com/chenwudao/Embodied-Adapters) | 离线检查相机映射、动作语义和观测时序。Try synthetic examples where matching tensor shapes hide incompatible robot commands. |
 | [AutoGlass](https://github.com/chenwudao/AutoGlass) | 智能眼镜项目的眼部特征模拟与回归原型。Explore the simulated eye data and modeling behind the smart-glasses project. |
 | [DoubleROI-OpenMV](https://github.com/chenwudao/DoubleROI-OpenMV) | 通道识别小车的 STM32 控制代码与 OpenMV 双层 ROI 笔记。Read the car firmware and the design notes for stabilizing camera detections. |
