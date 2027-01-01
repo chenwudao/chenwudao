@@ -5,9 +5,14 @@ BSc student in Data Science and Big Data Technology · South China University of
 
 [中文主页](https://chenwudao.github.io/) · [English](https://chenwudao.github.io/en/) · [博客](https://chenwudao.github.io/blog/) · [Research notes](https://chenwudao.github.io/en/blog/) · [Jessewudao@outlook.com](mailto:Jessewudao@outlook.com)
 
-我研究**具身智能体的感知与决策**。我关心机器人怎样结合视觉和触觉调整动作，以及学到的技能换到另一台机械臂上还能否使用。在舒琳课题组，我负责具身智能方向的技术工作，指导同学微调 VLA 模型并在真机上部署。
+我研究**可信与高效的具身智能**。在舒琳课题组，我负责具身智能方向的技术工作，指导同学微调视觉语言动作模型（VLA）并在真机上部署。
 
-I study how robots use vision and touch to decide what to do next. In Lin Shu’s group, I worked on transferring manipulation skills across platforms and helped students fine-tune and deploy vision-language-action models on physical robots.
+My research focuses on **Trustworthy and Efficient Embodied Intelligence**. In Lin Shu’s group, I led technical work on embodied AI and mentored students in fine-tuning and deploying vision-language-action models on real robots.
+
+- 具身智能与视觉语言动作模型 · Embodied AI and Vision-Language-Action Models
+- 多模态人工智能安全与鲁棒性 · Multimodal AI Safety and Robustness
+- 视触觉感知与机器人操作 · Visuotactile Perception and Robotic Manipulation
+- 智能体的高效推理与推断 · Efficient Agent Reasoning and Inference
 
 **正在寻找远程或线下科研助理机会。** I’m open to remote or on-site research assistant roles.
 
