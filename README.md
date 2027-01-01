@@ -15,38 +15,46 @@ I study how robots use vision and touch to decide what to do next. In Lin Shu’
 
 ### [Multimodal physiological correlates and prediction of transcutaneous electrotactile perception thresholds](https://doi.org/10.1016/j.array.2026.101462)
 
-*Array* 32, 101462 (2026) · [复现代码 · Code](https://github.com/chenwudao/Electrotactility) · [中文笔记](https://chenwudao.github.io/blog/electrotactile-thresholds/) · [English notes](https://chenwudao.github.io/en/blog/electrotactile-thresholds/)
+Hongbo Yao, Chuhang Lin, **Junxi Chen**, Siyuan Li, Shaofeng Tan, Jane You, Qiwei Xiong, Haoqiang Hua, Lin Shu
+
+*Array* 32, 101462 (2026) · [论文 · Paper](https://doi.org/10.1016/j.array.2026.101462) · [复现代码 · Code](https://github.com/chenwudao/Electrotactility) · [中文笔记](https://chenwudao.github.io/blog/electrotactile-thresholds/) · [English notes](https://chenwudao.github.io/en/blog/electrotactile-thresholds/)
 
 我参与方法设计、代码实现、验证和可视化。基于 32 人的 128 条手指记录，随机森林区分高低电触觉阈值的跨受试者五折平均准确率为 **72.86%**。  
 I worked on modeling, validation and visualization. The random forest averaged **72.86%** strict accuracy across five participant-wise folds covering 128 finger records from 32 people.
 
 ### [CROA: Cross-Representation Optimal Alignment for Fine-Grained Targeted Transfer Attacks on MLLMs](https://github.com/chenwudao/CROAttack)
 
-**第一作者 · First author** · 目标会议 ICASSP 2027 · 公开稿件，录用结果待定 / Public manuscript, decision pending · [Manuscript](https://github.com/chenwudao/CROAttack/blob/main/paper_icassp/CROA_ICASSP2027.pdf) · [中文笔记](https://chenwudao.github.io/blog/croa-evaluation/) · [English notes](https://chenwudao.github.io/en/blog/croa-evaluation/)
+**共同第一作者 · Co-first Author** · 公开稿件 · Public manuscript
 
-我们用 100 对图像评测六个多模态模型，分析相同的图像变化如何影响不同模型生成的描述。  
-We measured how often six models produced captions matching a specified target and how many target details the captions retained.
+**Junxi Chen**†, Max He†, Jiahao Zhang, Xiaoli Zhao, Jinyi Pang, Zuyi Li, Yilin Wu · † 同等贡献 / Equal contribution
+
+同一处图像扰动，能否让不同模型都描述出指定目标的细节？我们在六个多模态大模型上测试了 100 对源图与目标图，分别衡量整句语义与目标关键词的匹配程度，分析细粒度定向攻击如何跨模型迁移。
+
+Can the same image perturbation steer different models toward the details of a chosen target? We tested fine-grained targeted transfer across six multimodal language models on 100 source–target image pairs, scoring both caption meaning and target keywords.
+
+[论文 · Paper](https://github.com/chenwudao/CROAttack/blob/main/paper_icassp/CROA_ICASSP2027.pdf) · [代码 · Code](https://github.com/chenwudao/CROAttack) · [中文笔记](https://chenwudao.github.io/blog/croa-evaluation/) · [English notes](https://chenwudao.github.io/en/blog/croa-evaluation/)
 
 ## 研究经历 · Research experience
 
-> 两篇论文均暂无 arXiv 预印本，论文与代码暂不公开。  
-> Neither has an arXiv preprint. The manuscripts and code remain private.
+### TacBound: Uncertainty-Aware Visuotactile Supervision for Fragile Manipulation with Frozen VLAs
 
-### TacBound · 易损物体的视触觉抓取 / Visuotactile control for fragile objects
+**第一作者 · 研究论文** / **First Author · Research Manuscript**
 
-**第一作者 · First author** · 已投稿至 CVPR 2027 / Submitted to CVPR 2027
+夹起一颗生鸡蛋，握力太小会滑落，太大又会压破蛋壳。TacBound 在接触前用视觉估计所需握力和形变参考值，抓取后根据指尖触觉调整握力，保持原有 VLA 策略参数不变。我们在 Franka Research 3 上测试了这套方法，公开了代码和 50 段真机演示，包含成功和失败案例。
 
-抓起纸杯时，夹得太松会滑落，太紧又会压瘪杯壁。我将接触前的视觉估计与抓取过程中的指尖触觉结合，让机器人在保持原有动作策略不变的情况下调整握力，并在不同机械臂上验证了这套方法。
+How can a robot pick up a raw egg without dropping or cracking it? Before contact, TacBound uses vision to estimate the grip force needed and set a deformation reference. During transport, it adjusts the grip using fingertip feedback while keeping the VLA policy frozen. We tested it on a Franka Research 3 and released the code and 50 real-robot clips, including successes and failures.
 
-A loose grip lets a paper cup slip, while a tight one can crush it. I combined visual estimates before contact with fingertip feedback during the grasp to adjust grip force while keeping the motion policy frozen. I evaluated the approach across several robot arms.
+[代码 · Code](https://github.com/chenwudao/Tacbound) · [真机演示 · Demo](https://github.com/chenwudao/Tacbound/blob/main/demos/README.md) · [生鸡蛋抓放 · Egg placement](https://github.com/chenwudao/Tacbound/blob/main/demos/videos/04_novel_object_egg/egg_03_tacbound_intact.mp4)
 
-### IS-Attack · 多模态模型的视觉编码器鲁棒性 / Vision encoder robustness in multimodal models
+### IS-Attack · 多模态大模型的视觉编码器鲁棒性 / Vision encoder robustness in multimodal large language models
 
-**第一作者 · First author** · 已投稿至 CVPR 2027 / Submitted to CVPR 2027
+**第一作者 · 研究论文** / **First Author · Research Manuscript**
 
-视觉编码器受到干扰后，模型会漏掉图像细节，还是会凭空描述物体？我在三种开源模型上比较了六种视觉编码器配置，分别评估图像描述、视觉问答和物体幻觉。
+视觉特征受到干扰时，模型会漏掉图像细节，还是会描述并不存在的物体？我在三种开源多模态大模型上比较了六种视觉编码器配置，分别评估图像描述、视觉问答和物体幻觉。
 
-When visual features are perturbed, does a model miss details or describe objects that are absent? I compared six vision encoder configurations across three open models, evaluating captioning, visual question answering and object hallucination separately.
+When visual features are perturbed, does a model miss details or describe objects that are absent? I compared six vision encoder configurations across three open multimodal models, evaluating image captioning, visual question answering and object hallucination separately.
+
+论文与代码暂未公开。 / The manuscript and code are not public.
 
 ## 机器人与交互 · Robotics and interaction
 
