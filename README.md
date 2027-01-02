@@ -51,7 +51,7 @@ How can a robot pick up a raw egg without dropping or cracking it? Before contac
 
 [项目页](https://chenwudao.github.io/blog/tacbound/) · [Project Page](https://chenwudao.github.io/en/blog/tacbound/) · [代码 · Code](https://github.com/chenwudao/Tacbound) · [真机演示 · Demo](https://github.com/chenwudao/Tacbound/blob/main/demos/README.md) · [生鸡蛋抓放 · Egg placement](https://github.com/chenwudao/Tacbound/blob/main/demos/videos/04_novel_object_egg/egg_03_tacbound_intact.mp4)
 
-### IS-Attack · 多模态大模型的视觉编码器鲁棒性 / Vision encoder robustness in multimodal large language models
+### IS-Attack: Residual Inversion for Gray-Box Attacks on LVLM Vision Encoders
 
 **第一作者 · 研究论文** / **First Author · Research Manuscript**
 
@@ -59,16 +59,20 @@ How can a robot pick up a raw egg without dropping or cracking it? Before contac
 
 When visual features are perturbed, does a model miss details or describe objects that are absent? I compared six vision encoder configurations across three open multimodal models, evaluating image captioning, visual question answering and object hallucination separately.
 
-论文与代码暂未公开。 / The manuscript and code are not public.
+![IS-Attack framework](https://chenwudao.github.io/media/is-attack.png)
 
-[评测任务图解](https://chenwudao.github.io/blog/vision-encoder-evaluation/) · [Illustrated evaluation guide](https://chenwudao.github.io/en/blog/vision-encoder-evaluation/)
+[核心代码与 CPU 测试 · Core code and CPU checks](https://github.com/chenwudao/IS-Attack) · 论文暂未公开 / Manuscript not public
+
+[IS-Attack 框架图](https://chenwudao.github.io/blog/vision-encoder-evaluation/) · [IS-Attack framework](https://chenwudao.github.io/en/blog/vision-encoder-evaluation/)
 
 ## 机器人与交互 · Robotics and interaction
 
 | 项目 · Project | 可以查看的内容 · What to explore |
 | --- | --- |
-| [WholeDex · Unitree G1](https://zihengxu-xukespear.github.io/research/psi0/) | 与 Ziheng Xu 合作，研究手指、手臂与躯干如何协同完成抓放。[真机演示 · Robot demo](https://zihengxu-xukespear.github.io/research/psi0/#demo) · Whole-body dexterous manipulation in collaboration with Ziheng Xu. |
-| [RunAhead G1](https://github.com/chenwudao/RunAhead-G1) | [仿真回放](https://chenwudao.github.io/blog/runahead-g1/) · [Simulation demo](https://chenwudao.github.io/en/blog/runahead-g1/) · 对照 500 条赛道的恢复结果。Compare V15 and V5 on 500 paired MuJoCo courses. |
+| [WholeDex · Unitree G1](https://chenwudao.github.io/#wholedex) | G1 真机抓放，协调手指、手臂与躯干。[Real-robot demo](https://chenwudao.github.io/en/#wholedex) |
+| [FlowRUA](https://github.com/chenwudao/FlowRUA) | 机械臂在运动中响应新的语音指令。[Interruptible manipulation demo](https://chenwudao.github.io/en/#flowrua) |
+| [ForeDex](https://chenwudao.github.io/#foredex) | 用前臂肌电信号遥操作机械臂与灵巧手。[Teleoperation demo](https://chenwudao.github.io/en/#foredex) |
+| [RunAhead G1 · 课程项目 / Course project](https://github.com/chenwudao/RunAhead-G1) | [仿真回放](https://chenwudao.github.io/blog/runahead-g1/) · [Simulation demo](https://chenwudao.github.io/en/blog/runahead-g1/) · 对照 500 条赛道的恢复结果。Compare V15 and V5 on 500 paired MuJoCo courses. |
 | [Embodied Adapters](https://github.com/chenwudao/Embodied-Adapters) | 离线检查相机映射、动作语义和观测时序。Try synthetic examples where matching tensor shapes hide incompatible robot commands. |
 | [AutoGlass](https://github.com/chenwudao/AutoGlass) | 智能眼镜项目的眼部特征模拟与回归原型。Explore the simulated eye data and modeling behind the smart-glasses project. |
 | [DoubleROI-OpenMV](https://github.com/chenwudao/DoubleROI-OpenMV) | 通道识别小车的 STM32 控制代码与 OpenMV 双层 ROI 笔记。Read the car firmware and the design notes for stabilizing camera detections. |
