@@ -1,4 +1,6 @@
-<img align="right" src="./avatar.jpg" alt="Junxi Chen with a dog" width="128" height="128" />
+<p align="center">
+  <img src="./avatar.jpg" alt="Junxi Chen with a dog" width="128" height="128" />
+</p>
 
 # Junxi Chen · 陈俊西
 
