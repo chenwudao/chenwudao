@@ -1,3 +1,5 @@
+<img align="right" src="./avatar.jpg" alt="Junxi Chen with a dog" width="128" height="128" />
+
 # Junxi Chen · 陈俊西
 
 华南理工大学未来技术学院 · 数据科学与大数据技术本科生 · 预计 2028 年毕业  
