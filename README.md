@@ -90,8 +90,6 @@ The public release includes the feature objective, two-stage image optimizer and
 
 ## 机器人与交互 · Robotics and interaction
 
-WholeDex、FlowRUA 和 ForeDex 与 Ziheng Xu 共同完成。I worked with Ziheng Xu on WholeDex, FlowRUA and ForeDex.
-
 | 项目 · Project | 可以查看的内容 · What to explore |
 | --- | --- |
 | [WholeDex · Unitree G1](https://github.com/chenwudao/WholeDex) | G1 真机抓放，协调手指、手臂与躯干。[真机与框架](https://chenwudao.github.io/blog/wholedex/) · [Demo & architecture](https://chenwudao.github.io/en/blog/wholedex/) |
