@@ -67,6 +67,7 @@ When visual features are perturbed, does a model miss details or describe object
 
 | 项目 · Project | 可以查看的内容 · What to explore |
 | --- | --- |
+| [WholeDex · Unitree G1](https://zihengxu-xukespear.github.io/research/psi0/) | 与 Ziheng Xu 合作，研究手指、手臂与躯干如何协同完成抓放。[真机演示 · Robot demo](https://zihengxu-xukespear.github.io/research/psi0/#demo) · Whole-body dexterous manipulation in collaboration with Ziheng Xu. |
 | [RunAhead G1](https://github.com/chenwudao/RunAhead-G1) | [仿真回放](https://chenwudao.github.io/blog/runahead-g1/) · [Simulation demo](https://chenwudao.github.io/en/blog/runahead-g1/) · 对照 500 条赛道的恢复结果。Compare V15 and V5 on 500 paired MuJoCo courses. |
 | [Embodied Adapters](https://github.com/chenwudao/Embodied-Adapters) | 离线检查相机映射、动作语义和观测时序。Try synthetic examples where matching tensor shapes hide incompatible robot commands. |
 | [AutoGlass](https://github.com/chenwudao/AutoGlass) | 智能眼镜项目的眼部特征模拟与回归原型。Explore the simulated eye data and modeling behind the smart-glasses project. |
