@@ -28,6 +28,12 @@ Hongbo Yao, Chuhang Lin, **Junxi Chen**, Siyuan Li, Shaofeng Tan, Jane You, Qiwe
 
 *Array* 32, 101462 (2026) · [论文 · Paper](https://doi.org/10.1016/j.array.2026.101462) · [复现代码 · Code](https://github.com/chenwudao/Electrotactility) · [中文笔记](https://chenwudao.github.io/blog/electrotactile-thresholds/) · [English notes](https://chenwudao.github.io/en/blog/electrotactile-thresholds/)
 
+<p align="center">
+  <a href="https://chenwudao.github.io/blog/electrotactile-thresholds/#demo"><img src="https://raw.githubusercontent.com/chenwudao/chenwudao.github.io/main/src/assets/fingertip.png" width="270" alt="指尖电触觉阈值交互演示 · Explore fingertip stimulation thresholds" /></a>
+</p>
+
+[交互演示 · Interactive demo](https://chenwudao.github.io/en/blog/electrotactile-thresholds/#demo)
+
 我参与方法设计、代码实现、验证和可视化。基于 32 人的 128 条手指记录，随机森林区分高低电触觉阈值的跨受试者五折平均准确率为 **72.86%**。  
 I worked on modeling, validation and visualization. The random forest averaged **72.86%** strict accuracy across five participant-wise folds covering 128 finger records from 32 people.
 
@@ -41,7 +47,11 @@ I worked on modeling, validation and visualization. The random forest averaged *
 
 Can the same image perturbation steer different models toward the details of a chosen target? We tested fine-grained targeted transfer across six multimodal language models on 100 source–target image pairs, scoring both caption meaning and target keywords.
 
-[论文 · Paper](https://github.com/chenwudao/CROAttack/blob/main/paper_icassp/CROA_ICASSP2027.pdf) · [代码 · Code](https://github.com/chenwudao/CROAttack) · [中文笔记](https://chenwudao.github.io/blog/croa-evaluation/) · [English notes](https://chenwudao.github.io/en/blog/croa-evaluation/)
+<p align="center">
+  <a href="https://chenwudao.github.io/blog/croa-evaluation/#demo"><img src="https://chenwudao.github.io/media/croa.png" width="500" alt="CROA 与四种基线在六个模型上的表现 · Six-model comparison" /></a>
+</p>
+
+[交互图表 · Interactive chart](https://chenwudao.github.io/en/blog/croa-evaluation/#demo) · [论文 · Paper](https://github.com/chenwudao/CROAttack/blob/main/paper_icassp/CROA_ICASSP2027.pdf) · [代码 · Code](https://github.com/chenwudao/CROAttack) · [中文笔记](https://chenwudao.github.io/blog/croa-evaluation/) · [English notes](https://chenwudao.github.io/en/blog/croa-evaluation/)
 
 ## 研究经历 · Research experience
 
@@ -53,7 +63,11 @@ Can the same image perturbation steer different models toward the details of a c
 
 How can a robot pick up a raw egg without dropping or cracking it? Before contact, TacBound uses vision to estimate the grip force needed and set a deformation reference. During transport, it adjusts the grip using fingertip feedback while keeping the VLA policy frozen. We tested it on a Franka Research 3 and released the code and 50 real-robot clips, including successes and failures.
 
-[项目页](https://chenwudao.github.io/blog/tacbound/) · [Project Page](https://chenwudao.github.io/en/blog/tacbound/) · [代码 · Code](https://github.com/chenwudao/Tacbound) · [真机演示 · Demo](https://github.com/chenwudao/Tacbound/blob/main/demos/README.md) · [生鸡蛋抓放 · Egg placement](https://github.com/chenwudao/Tacbound/blob/main/demos/videos/04_novel_object_egg/egg_03_tacbound_intact.mp4)
+<p align="center">
+  <a href="https://chenwudao.github.io/blog/tacbound/#demo"><img src="https://chenwudao.github.io/media/egg.jpg" width="680" alt="点击观看机械臂抓放生鸡蛋 · Watch the real-robot egg placement demo" /></a>
+</p>
+
+[▶ 播放真机演示 · Play demo](https://chenwudao.github.io/blog/tacbound/#demo) · [Project Page](https://chenwudao.github.io/en/blog/tacbound/) · [代码 · Code](https://github.com/chenwudao/Tacbound) · [真机演示 · Demo](https://github.com/chenwudao/Tacbound/blob/main/demos/README.md) · [生鸡蛋抓放 · Egg placement](https://github.com/chenwudao/Tacbound/blob/main/demos/videos/04_novel_object_egg/egg_03_tacbound_intact.mp4)
 
 ### IS-Attack: Residual Inversion for Gray-Box Attacks on LVLM Vision Encoders
 
@@ -63,21 +77,26 @@ How can a robot pick up a raw egg without dropping or cracking it? Before contac
 
 When visual features are perturbed, does a model miss details or describe objects that are absent? I compared six vision encoder configurations across three open multimodal models, evaluating image captioning, visual question answering and object hallucination separately.
 
-![IS-Attack framework](https://chenwudao.github.io/media/is-attack.png)
+<p align="center">
+  <a href="https://chenwudao.github.io/blog/vision-encoder-evaluation/#demo"><img src="https://chenwudao.github.io/media/is-attack.png" width="740" alt="IS-Attack 方法框架与独立图像描述示例 · Framework and captioning example" /></a>
+</p>
 
-[核心代码与 CPU 测试 · Core code and CPU checks](https://github.com/chenwudao/IS-Attack) · 论文暂未公开 / Manuscript not public
+公开版本包含特征目标、两阶段图像优化器和合成输入的 CPU 示例。论文暂未公开。  
+The public release includes the feature objective, two-stage image optimizer and synthetic CPU demos. The manuscript remains private.
 
-[IS-Attack 框架图](https://chenwudao.github.io/blog/vision-encoder-evaluation/) · [IS-Attack framework](https://chenwudao.github.io/en/blog/vision-encoder-evaluation/)
+[代码 · Code](https://github.com/chenwudao/IS-Attack) · [CPU 示例 · Demos](https://github.com/chenwudao/IS-Attack#quick-start) · [协议与消融 · Protocol](https://github.com/chenwudao/IS-Attack/blob/main/docs/protocol.md) · [验证 · Checks](https://github.com/chenwudao/IS-Attack#verification)
+
+[图解](https://chenwudao.github.io/blog/vision-encoder-evaluation/) · [Illustrated guide](https://chenwudao.github.io/en/blog/vision-encoder-evaluation/)
 
 ## 机器人与交互 · Robotics and interaction
 
-标注「合作」的项目与 Ziheng Xu 共同完成。Projects marked “合作” are collaborations with Ziheng Xu.
+WholeDex、FlowRUA 和 ForeDex 与 Ziheng Xu 共同完成。I worked with Ziheng Xu on WholeDex, FlowRUA and ForeDex.
 
 | 项目 · Project | 可以查看的内容 · What to explore |
 | --- | --- |
-| [WholeDex (合作) · Unitree G1](https://github.com/chenwudao/WholeDex) | G1 真机抓放，协调手指、手臂与躯干。[真机与框架](https://chenwudao.github.io/blog/wholedex/) · [Demo & architecture](https://chenwudao.github.io/en/blog/wholedex/) |
-| [FlowRUA (合作)](https://github.com/chenwudao/FlowRUA) | 机械臂在运动中响应新的语音指令。[Interruptible manipulation demo](https://chenwudao.github.io/en/#flowrua) |
-| [ForeDex (合作)](https://github.com/chenwudao/ForeDex) | 用前臂肌电信号遥操作机械臂与灵巧手。[真机与框架](https://chenwudao.github.io/blog/foredex/) · [Demo & architecture](https://chenwudao.github.io/en/blog/foredex/) |
+| [WholeDex · Unitree G1](https://github.com/chenwudao/WholeDex) | G1 真机抓放，协调手指、手臂与躯干。[真机与框架](https://chenwudao.github.io/blog/wholedex/) · [Demo & architecture](https://chenwudao.github.io/en/blog/wholedex/) |
+| [FlowRUA](https://github.com/chenwudao/FlowRUA) | 机械臂在运动中响应新的语音指令。[Interruptible manipulation demo](https://chenwudao.github.io/en/#flowrua) |
+| [ForeDex](https://github.com/chenwudao/ForeDex) | 用前臂肌电信号遥操作机械臂与灵巧手。[真机与框架](https://chenwudao.github.io/blog/foredex/) · [Demo & architecture](https://chenwudao.github.io/en/blog/foredex/) |
 | [RunAhead G1 · 课程项目 / Course project](https://github.com/chenwudao/RunAhead-G1) | [仿真回放](https://chenwudao.github.io/blog/runahead-g1/) · [Simulation demo](https://chenwudao.github.io/en/blog/runahead-g1/) · 对照 500 条赛道的恢复结果。Compare V15 and V5 on 500 paired MuJoCo courses. |
 | [Embodied Adapters](https://github.com/chenwudao/Embodied-Adapters) | 离线检查相机映射、动作语义和观测时序。Try synthetic examples where matching tensor shapes hide incompatible robot commands. |
 | [AutoGlass](https://github.com/chenwudao/AutoGlass) | 智能眼镜项目的眼部特征模拟与回归原型。Explore the simulated eye data and modeling behind the smart-glasses project. |
