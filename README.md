@@ -67,11 +67,13 @@ When visual features are perturbed, does a model miss details or describe object
 
 ## 机器人与交互 · Robotics and interaction
 
+标注「合作」的项目与 Ziheng Xu 共同完成。Projects marked “合作” are collaborations with Ziheng Xu.
+
 | 项目 · Project | 可以查看的内容 · What to explore |
 | --- | --- |
-| [WholeDex · Unitree G1](https://github.com/chenwudao/WholeDex) | G1 真机抓放，协调手指、手臂与躯干。[真机与框架](https://chenwudao.github.io/blog/wholedex/) · [Demo & architecture](https://chenwudao.github.io/en/blog/wholedex/) |
-| [FlowRUA](https://github.com/chenwudao/FlowRUA) | 机械臂在运动中响应新的语音指令。[Interruptible manipulation demo](https://chenwudao.github.io/en/#flowrua) |
-| [ForeDex](https://github.com/chenwudao/ForeDex) | 用前臂肌电信号遥操作机械臂与灵巧手。[真机与框架](https://chenwudao.github.io/blog/foredex/) · [Demo & architecture](https://chenwudao.github.io/en/blog/foredex/) |
+| [WholeDex (合作) · Unitree G1](https://github.com/chenwudao/WholeDex) | G1 真机抓放，协调手指、手臂与躯干。[真机与框架](https://chenwudao.github.io/blog/wholedex/) · [Demo & architecture](https://chenwudao.github.io/en/blog/wholedex/) |
+| [FlowRUA (合作)](https://github.com/chenwudao/FlowRUA) | 机械臂在运动中响应新的语音指令。[Interruptible manipulation demo](https://chenwudao.github.io/en/#flowrua) |
+| [ForeDex (合作)](https://github.com/chenwudao/ForeDex) | 用前臂肌电信号遥操作机械臂与灵巧手。[真机与框架](https://chenwudao.github.io/blog/foredex/) · [Demo & architecture](https://chenwudao.github.io/en/blog/foredex/) |
 | [RunAhead G1 · 课程项目 / Course project](https://github.com/chenwudao/RunAhead-G1) | [仿真回放](https://chenwudao.github.io/blog/runahead-g1/) · [Simulation demo](https://chenwudao.github.io/en/blog/runahead-g1/) · 对照 500 条赛道的恢复结果。Compare V15 and V5 on 500 paired MuJoCo courses. |
 | [Embodied Adapters](https://github.com/chenwudao/Embodied-Adapters) | 离线检查相机映射、动作语义和观测时序。Try synthetic examples where matching tensor shapes hide incompatible robot commands. |
 | [AutoGlass](https://github.com/chenwudao/AutoGlass) | 智能眼镜项目的眼部特征模拟与回归原型。Explore the simulated eye data and modeling behind the smart-glasses project. |
